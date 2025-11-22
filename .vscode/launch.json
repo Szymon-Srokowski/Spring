@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SpringPeopleApplication<spring-people>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "pl.edu.zut.spring_people.SpringPeopleApplication",
+            "projectName": "spring-people",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
